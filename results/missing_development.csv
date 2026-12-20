@@ -1,0 +1,13 @@
+,missing_n,missing_pct
+PassengerId,0,0.0
+Survived,0,0.0
+Pclass,0,0.0
+Name,0,0.0
+Sex,0,0.0
+Age,145,20.39381153305204
+SibSp,0,0.0
+Parch,0,0.0
+Ticket,0,0.0
+Fare,0,0.0
+Cabin,538,75.66807313642757
+Embarked,2,0.2812939521800281
